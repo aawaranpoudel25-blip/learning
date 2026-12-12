@@ -1,6 +1,8 @@
+
 # learning
-i am learning 
-<br>
+
+i am learning
+
 i am making a change.
-<br>
-Author: Aawaran Poudel
+
+Author: Aawaran
